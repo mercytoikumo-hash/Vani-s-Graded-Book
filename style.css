@@ -1,0 +1,49 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Roboto";
+}
+
+body {
+  background-image: url("Grade books.jpeg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  height: 100vh;
+  margin: 0;
+}
+
+header {
+  text-align: center;
+  background-color: #05020c;
+  color: white;
+  height: 80px;
+}
+
+header h1 {
+  position: relative;
+  top: 20px;
+}
+
+.text {
+  text-align: center;
+  margin: 50px;
+  color: white;
+  font-weight: 50px;
+  font-size: 25px;
+}
+
+.direction {
+  width: 300px;
+  padding: 40px;
+  text-align: center;
+  background-color: #06040a;
+  border-radius: 10px;
+  margin: auto;
+}
+
+.direction p {
+  color: white;
+}
